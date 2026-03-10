@@ -1,0 +1,26 @@
+.flex-container{
+    width: 600px;
+    display: flex;
+    /* flex-direction: column; */
+    background-color: aquamarine;
+    justify-content: space-evenly;
+}
+.box{
+    flex: 1;
+}
+.box-1{
+    background-color: beige;
+    flex: 2;
+    order: 1;
+}
+.box-2{
+    background-color: cadetblue;
+    order: 3;
+}
+.box-3{
+    background-color: blueviolet;
+    order: 4;
+}
+.box-4{
+    background-color: brown;
+}

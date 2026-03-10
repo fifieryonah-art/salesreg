@@ -1,0 +1,12 @@
+.grid-container{
+    width: 600px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
+    gap: 20px;
+}
+.box{
+    background-color: aqua;
+    padding: 20px;
+    margin: 1px;
+}
